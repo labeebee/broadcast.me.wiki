@@ -1,23 +1,17 @@
-**Broadcastme wiki!**
+**Broadcast.me wiki!**
 
 Welcome!
 
 This will be a python library that provides the user with an option to broadcast her updates to all of her social media channels simultaneously. During the development the focus will be on facebook and twitter and could be grown into other platforms as well.
 
 ### Layer 0 : Authentication/Create User
-    Responsibility : Creates users or authenticates users.
+    Responsibility : Creates users or authenticates users for the corresponding PC.
     Inputs : Username, password.
-    APIs : does_exist(username): Searches for the username in the user_db and returns True or False.
-           user_login(username,password): Returns userid if pw == saved password.
-           signup(username, password): Adds the username and password to user_db.
+    APIs : signin(username, password): Returns True if signin is successfull, else returns False.
+           signup(username, password): Adds the username and password to db.json
 
-### Layer 1 : Channel Config
-    Responsibility : Configures Accounts of social media channels and saves them in a database channel_db.
-    Inputs : Title (eg: Facebbok, twitter etc), username, password.
-    APIs : multi_login(Title, username, password). Returns True / False
-           
     
-### Layer 2 : Poster layer
+### Layer 1 : Poster layer
     Responsibility :  Posts to the specific social media channels.
     Inputs : Title, Message
     APIs : is_available(title, userid) - Returns True/False.
